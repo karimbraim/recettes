@@ -228,7 +228,7 @@ git log --stat
 git diff-tree --no-commit-id --name-only -r HEAD~1
 
 # 4. Contenu de index.html dans le premier commit
-git show HEAD~6:index.html
+$ git show HEAD~6:git/exercice-git-1-easy/recettes/index.html
 
 # 5. Différences entre premier et dernier commit
 git diff HEAD~6 HEAD -- index.html
